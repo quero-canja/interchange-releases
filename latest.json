@@ -1,11 +1,11 @@
 {
-  "version": "0.7.6",
-  "build": 13,
-  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.6/Canja-Interchange-0.7.6.zip",
-  "sha256": "9c3abe48dd3aa807391740b23fc9db8fa5c73abd7fd9f2b10e86def34230f067",
-  "size": 847389,
+  "version": "0.7.7",
+  "build": 14,
+  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.7/Canja-Interchange-0.7.7.zip",
+  "sha256": "eaadb8364203e2e725744cbdfdf12fd076fd10417a75ac87e053a248bed0d65c",
+  "size": 1240467,
   "min_build": 0,
-  "notes_pt": "Mídia em pasta Audio Files ao lado do OMF/AAF: a 0.7.3 achava os arquivos mas não conseguia ler (\"Load failed\" ou \"formato não suportado\"). Agora lê.",
-  "notes_en": "Media in an Audio Files folder next to the OMF/AAF: since 0.7.3 the files were found but could not be read (\"Load failed\" or \"unsupported format\"). They are read now.",
-  "date": "2026-11-06T22:06:53.328Z"
+  "notes_pt": "Nova aba Loudness: o DD Loudness da Dani dentro do Interchange. Mede e corrige loudness, true peak e LRA para TV, streaming, podcast e spot, e gera o laudo em PDF. Também lê OMF acima de 2 GB e avisa quando a mídia do Dropbox está só online.",
+  "notes_en": "New Loudness tab: Dani's DD Loudness inside Interchange. Measures and fixes loudness, true peak and LRA for TV, streaming, podcast and spots, and saves the report as PDF. Also reads OMFs over 2 GB and warns when Dropbox media is online-only.",
+  "date": "2026-12-01T19:59:14.981Z"
 }
