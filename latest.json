@@ -1,11 +1,11 @@
 {
-  "version": "0.7.7",
-  "build": 14,
-  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.7/Canja-Interchange-0.7.7.zip",
-  "sha256": "eaadb8364203e2e725744cbdfdf12fd076fd10417a75ac87e053a248bed0d65c",
-  "size": 1240467,
+  "version": "0.7.8",
+  "build": 15,
+  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.8/Canja-Interchange-0.7.8.zip",
+  "sha256": "2197421728da03d5dcc98c04858c02f7c0b78d6e0e2e37ac2c7163702f177857",
+  "size": 1241312,
   "min_build": 0,
-  "notes_pt": "Nova aba Loudness: o DD Loudness da Dani dentro do Interchange. Mede e corrige loudness, true peak e LRA para TV, streaming, podcast e spot, e gera o laudo em PDF. Também lê OMF acima de 2 GB e avisa quando a mídia do Dropbox está só online.",
-  "notes_en": "New Loudness tab: Dani's DD Loudness inside Interchange. Measures and fixes loudness, true peak and LRA for TV, streaming, podcast and spots, and saves the report as PDF. Also reads OMFs over 2 GB and warns when Dropbox media is online-only.",
-  "date": "2026-12-01T19:59:14.981Z"
+  "notes_pt": "A aba Loudness agora se chama DD Loudness, o app de loudness da Dani dentro do Interchange.",
+  "notes_en": "The Loudness tab is now called DD Loudness, Dani's loudness app inside the Interchange.",
+  "date": "2026-12-02T00:16:46.533Z"
 }
