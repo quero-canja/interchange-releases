@@ -1,11 +1,12 @@
 {
-  "version": "0.7.10",
-  "build": 17,
-  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.10/Canja-Interchange-0.7.10.zip",
-  "sha256": "c5e31327964683f4e41706c0e207433217e2dbfa3efa9798b11750b8573a1b0f",
-  "size": 1250181,
+  "version": "0.7.11",
+  "build": 18,
+  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.11/Canja-Interchange-0.7.11.zip",
+  "sha256": "f5604d2d672a25248d73a81b83ec66fb83db6400890c93cdb59f6b1cd86860a0",
+  "size": 1171927,
   "min_build": 0,
-  "notes_pt": "Laudo do DD Loudness em PDF agora sai com a marca da Canja.",
-  "notes_en": "DD Loudness PDF report now carries the Canja brand.",
-  "date": "2026-12-04T17:21:33.845Z"
+  "notes_pt": "Nova aba Library: o acervo da Canja dentro do app, com a mesma conta. As próximas atualizações instalam sozinhas ao abrir. ⌘O abre o seletor da aba que está na frente, e as cores do tema claro da aba DD Loudness ficaram mais legíveis. Na primeira abertura, o idioma e a última pasta de destino voltam ao padrão.",
+  "notes_en": "New Library tab: the Canja library inside the app, with the same account. Future updates install by themselves when the app opens. ⌘O opens the picker of the tab in front, and the DD Loudness light theme colors are easier to read. On first launch, language and last destination folder go back to default.",
+  "date": "2026-12-17T23:29:04.883Z",
+  "commit": "1784f44878928bc7c5abb7b20b39fa286322b39a"
 }
