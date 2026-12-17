@@ -1,12 +1,12 @@
 {
-  "version": "0.7.11",
-  "build": 18,
-  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.11/Canja-Interchange-0.7.11.zip",
-  "sha256": "f5604d2d672a25248d73a81b83ec66fb83db6400890c93cdb59f6b1cd86860a0",
-  "size": 1171927,
+  "version": "0.7.12",
+  "build": 19,
+  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.12/Canja-Interchange-0.7.12.zip",
+  "sha256": "49bd15de03980356aebe1348a7b516575a81ea18e9b3dcf99fdf578a068b887a",
+  "size": 1174395,
   "min_build": 0,
-  "notes_pt": "Nova aba Library: o acervo da Canja dentro do app, com a mesma conta. As próximas atualizações instalam sozinhas ao abrir. ⌘O abre o seletor da aba que está na frente, e as cores do tema claro da aba DD Loudness ficaram mais legíveis. Na primeira abertura, o idioma e a última pasta de destino voltam ao padrão.",
-  "notes_en": "New Library tab: the Canja library inside the app, with the same account. Future updates install by themselves when the app opens. ⌘O opens the picker of the tab in front, and the DD Loudness light theme colors are easier to read. On first launch, language and last destination folder go back to default.",
-  "date": "2026-12-17T23:29:04.883Z",
-  "commit": "1784f44878928bc7c5abb7b20b39fa286322b39a"
+  "notes_pt": "O app agora também procura atualização com ele aberto: de 6 em 6 horas e quando o Mac acorda.",
+  "notes_en": "The app now also checks for updates while open: every 6 hours and when the Mac wakes up.",
+  "date": "2026-12-17T23:45:50.617Z",
+  "commit": "6245d41872e1ea22944837c4cba9247c5639ff20"
 }
