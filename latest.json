@@ -4,7 +4,7 @@
   "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.12/Canja-Interchange-0.7.12.zip",
   "sha256": "49bd15de03980356aebe1348a7b516575a81ea18e9b3dcf99fdf578a068b887a",
   "size": 1174395,
-  "min_build": 0,
+  "min_build": 19,
   "notes_pt": "O app agora também procura atualização com ele aberto: de 6 em 6 horas e quando o Mac acorda.",
   "notes_en": "The app now also checks for updates while open: every 6 hours and when the Mac wakes up.",
   "date": "2026-12-17T23:45:50.617Z",
