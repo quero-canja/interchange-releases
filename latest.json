@@ -1,12 +1,12 @@
 {
-  "version": "0.7.12",
-  "build": 19,
-  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.12/Canja-Interchange-0.7.12.zip",
-  "sha256": "49bd15de03980356aebe1348a7b516575a81ea18e9b3dcf99fdf578a068b887a",
-  "size": 1174395,
-  "min_build": 19,
-  "notes_pt": "O app agora também procura atualização com ele aberto: de 6 em 6 horas e quando o Mac acorda.",
-  "notes_en": "The app now also checks for updates while open: every 6 hours and when the Mac wakes up.",
-  "date": "2026-12-17T23:45:50.617Z",
-  "commit": "6245d41872e1ea22944837c4cba9247c5639ff20"
+  "version": "0.7.13",
+  "build": 20,
+  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.13/Canja-Interchange-0.7.13.zip",
+  "sha256": "2743c8ef7e343f4e3c9461cd05942b5c95bdd948178b3644ed1d2b22bb7cd95a",
+  "size": 1184211,
+  "min_build": 20,
+  "notes_pt": "Tema claro e escuro (☀/☾) no app, na Library e no DD. Library mais limpa dentro do app. Coleta de uso para a Canja, depois do aviso.",
+  "notes_en": "Light and dark theme (☀/☾) in the app, the Library and DD. Cleaner Library inside the app. Usage data for Canja, after the notice.",
+  "date": "2026-12-20T04:09:40.445Z",
+  "commit": "8151e62bf79a05315fc5f1d84facfeb19a29f11b"
 }
