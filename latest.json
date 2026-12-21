@@ -1,12 +1,12 @@
 {
-  "version": "0.7.13",
-  "build": 20,
-  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.13/Canja-Interchange-0.7.13.zip",
-  "sha256": "2743c8ef7e343f4e3c9461cd05942b5c95bdd948178b3644ed1d2b22bb7cd95a",
-  "size": 1184211,
-  "min_build": 20,
-  "notes_pt": "Tema claro e escuro (☀/☾) no app, na Library e no DD. Library mais limpa dentro do app. Coleta de uso para a Canja, depois do aviso.",
-  "notes_en": "Light and dark theme (☀/☾) in the app, the Library and DD. Cleaner Library inside the app. Usage data for Canja, after the notice.",
-  "date": "2026-12-20T04:09:40.445Z",
-  "commit": "8151e62bf79a05315fc5f1d84facfeb19a29f11b"
+  "version": "0.7.14",
+  "build": 21,
+  "url": "https://github.com/quero-canja/interchange-releases/releases/download/v0.7.14/Canja-Interchange-0.7.14.zip",
+  "sha256": "f8a3178c70aad3f8e54193c753309affc0feba2ad2bff30285cddd39ab7c69a8",
+  "size": 1185003,
+  "min_build": 21,
+  "notes_pt": "Rodapé mostra a versão certa do app.",
+  "notes_en": "Footer shows the right app version.",
+  "date": "2026-12-21T23:32:52.487Z",
+  "commit": "3d93fa76b1bd87e6482caec995552d1ec125c1b2"
 }
